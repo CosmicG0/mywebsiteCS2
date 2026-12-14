@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Турниры — CS2 Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CS2<span>Zone</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="teams.html">Команды</a>
+        <a href="events.html" class="active">Турниры</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>Турниры сезона 2026</h1>
+      <p>Календарь крупных ивентов: даты, призовые и где смотреть.</p>
+    </section>
+
+    <div class="timeline">
+      <article class="card event-card">
+        <span class="event-date">21–27 апр · Копенгаген</span>
+        <h3>BLAST Premier Spring Final</h3>
+        <div class="event-meta"><span class="pill">Призовой: 425 000 $</span><span class="pill">12 команд</span></div>
+        <p>Финал весеннего сезона BLAST с прямыми инвайтами для топ-6 рейтинга.</p>
+        <a href="https://www.blast.tv/" target="_blank" rel="noopener" class="event-link">Смотреть на blast.tv →</a>
+      </article>
+
+      <article class="card event-card">
+        <span class="event-date">5–11 мая · Берлин</span>
+        <h3>IEM Berlin 2026</h3>
+        <div class="event-meta"><span class="pill">Призовой: 1 000 000 $</span><span class="pill">16 команд</span></div>
+        <p>Первый миллионник сезона — групповой этап по швейцарской системе.</p>
+        <a href="https://liquipedia.net/counterstrike/" target="_blank" rel="noopener" class="event-link">Сетка на Liquipedia →</a>
+      </article>
+
+      <article class="card event-card featured">
+        <span class="event-date">6–22 июн · Стокгольм</span>
+        <h3>CS2 Major Championship</h3>
+        <div class="event-meta"><span class="pill major">Призовой: 1 250 000 $</span><span class="pill">24 команды</span></div>
+        <p>Главный турнир года: RMR-квалификации → Legends Stage → Champions Stage на арене Avicii.</p>
+        <a href="https://www.counter-strike.net/" target="_blank" rel="noopener" class="event-link">Официальный сайт →</a>
+      </article>
+
+      <article class="card event-card">
+        <span class="event-date">14–20 июл · Кёльн</span>
+        <h3>ESL Pro League Season 20</h3>
+        <div class="event-meta"><span class="pill">Призовой: 750 000 $</span><span class="pill">32 команды</span></div>
+        <p>Самая длинная лига сезона — 5 недель групповых стадий и плей-офф на арене LANXESS.</p>
+        <a href="https://www.esl.com/" target="_blank" rel="noopener" class="event-link">Расписание на ESL →</a>
+      </article>
+    </div>
+
+    <div class="stats-strip">
+      <div class="stat"><strong>3,4 млн $</strong><span>суммарный призовой</span></div>
+      <div class="stat"><strong>4</strong><span>крупных ивента</span></div>
+      <div class="stat"><strong>84</strong><span>матча в эфире</span></div>
+      <div class="stat"><strong>3</strong><span>миллионника</span></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>CS2 Zone</h4>
+        <p>Неофициальный справочник по соревновательной сцене Counter-Strike 2.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Внешние источники</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.hltv.org/" target="_blank" rel="noopener">HLTV — новости и результаты</a></li>
+          <li><a href="https://liquipedia.net/counterstrike/" target="_blank" rel="noopener">Liquipedia — сетки и даты</a></li>
+          <li><a href="https://www.blast.tv/" target="_blank" rel="noopener">BLAST — трансляции</a></li>
+          <li><a href="https://www.esl.com/" target="_blank" rel="noopener">ESL — Pro League</a></li>
+          <li><a href="https://www.counter-strike.net/" target="_blank" rel="noopener">Официальный сайт CS2</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="teams.html">Команды</a></li>
+          <li><a href="events.html">Турниры</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 CS2 Zone · учебный проект</span>
+      <span>Все права на товарные знаки принадлежат Valve Corporation</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.querySelector('.main-nav').classList.toggle('open');

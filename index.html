@@ -1,0 +1,122 @@
+	<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS2 Zone — киберспорт по Counter-Strike 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CS2<span>Zone</span></a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="teams.html">Команды</a>
+        <a href="events.html">Турниры</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-badge">Актуально на 2026</span>
+          <span class="hero-badge">Сайт создал, Третьяков И.А.</span>
+          <h1>Киберспорт по <span class="accent">Counter-Strike 2</span></h1>
+          <p>Рейтинги, команды, турниры и метовые карты — всё о соревновательной сцене CS2 в одном месте.</p>
+          <div class="hero-actions">
+            <a href="events.html" class="btn btn-primary">Смотреть турниры</a>
+            <a href="teams.html" class="btn btn-ghost">Топ-команды</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="card float-card">
+            <div class="stat-row"><span>Major 2026</span><strong> - 1 250 000 $</strong></div>
+            <div class="stat-row"><span>Призовой фонд сцены</span><strong> = 12 млн $</strong></div>
+            <div class="stat-row"><span>Активных команд</span><strong> - 96</strong></div>
+          </div>
+          <div class="card float-card small">
+            <span class="tag">Мета</span>
+            <p>Инферно и Мираж — самые пикаемые карты сезона.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-head">
+        <h2>Что сейчас в мете</h2>
+        <a href="events.html" class="section-link">Все новости →</a>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="card-tag">Карты</span>
+          <h3>Инферно возвращается в пул</h3>
+          <p>После переработки банановой зоны карта снова в топе пиков на квалификациях.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">Патч</span>
+          <h3>Изменения экономики MR12</h3>
+          <p>Стоимость форс-бая выросла — команды чаще играют эко-раунды на 3–4.</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">Сцена</span>
+          <h3>Новый состав топ-5</h3>
+          <p>Две команды из СНГ вошли в десятку рейтинга HLTV.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="section-head">
+        <h2>Быстрые цифры сезона</h2>
+      </div>
+      <div class="stats-strip">
+        <div class="stat"><strong>12 480 000 $</strong><span>призовых за сезон</span></div>
+        <div class="stat"><strong>84 %</strong><span>матчей на Dust2 и Mirage</span></div>
+        <div class="stat"><strong>128 тик</strong><span>серверы на Major</span></div>
+        <div class="stat"><strong>24</strong><span>состава в RMR-квалификациях</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>CS2 Zone</h4>
+        <p>Неофициальный справочник по соревновательной сцене Counter-Strike 2.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Внешние источники</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.hltv.org/" target="_blank" rel="noopener">HLTV — рейтинги и новости</a></li>
+          <li><a href="https://csgorating.org/" target="_blank" rel="noopener">CS Rating — статистика игроков</a></li>
+          <li><a href="https://www.counter-strike.net/" target="_blank" rel="noopener">Официальный сайт CS2</a></li>
+          <li><a href="https://liquipedia.net/counterstrike/" target="_blank" rel="noopener">Liquipedia — вики турниров</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="teams.html">Команды</a></li>
+          <li><a href="events.html">Турниры</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 CS2 Zone · учебный проект</span>
+      <span>Все права на товарные знаки принадлежат Valve Corporation</span>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.getElementById('navToggle');
+    const n = document.querySelector('.main-nav');
+    t.addEventListener('click', () => n.classList.toggle('open'));
+  </script>
+</body>
+</html>

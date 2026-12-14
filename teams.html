@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Команды — CS2 Zone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">CS2<span>Zone</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="teams.html" class="active">Команды</a>
+        <a href="events.html">Турниры</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>Команды сцены CS2</h1>
+      <p>Десятка рейтинга HLTV, составы и сильные карты.</p>
+    </section>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr><th>#</th><th>Команда</th><th>Регион</th><th>Рейтинг</th><th>Сильная карта</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td><strong>NAVI</strong></td><td>СНГ</td><td>94.2</td><td>Mirage</td></tr>
+          <tr><td>2</td><td><strong>FaZe Clan</strong></td><td>EU</td><td>92.8</td><td>Inferno</td></tr>
+          <tr><td>3</td><td><strong>Team Spirit</strong></td><td>СНГ</td><td>91.5</td><td>Dust2</td></tr>
+          <tr><td>4</td><td><strong>G2 Esports</strong></td><td>EU</td><td>90.1</td><td>Nuke</td></tr>
+          <tr><td>5</td><td><strong>MOUZ</strong></td><td>EU</td><td>89.4</td><td>Ancient</td></tr>
+          <tr><td>6</td><td><strong>ENCE</strong></td><td>EU</td><td>88.7</td><td>Overpass</td></tr>
+          <tr><td>7</td><td><strong>Cloud9</strong></td><td>СНГ</td><td>88.0</td><td>Mirage</td></tr>
+          <tr><td>8</td><td><strong>Liquid</strong></td><td>NA</td><td>87.3</td><td>Inferno</td></tr>
+          <tr><td>9</td><td><strong>Heroic</strong></td><td>EU</td><td>86.9</td><td>Vertigo</td></tr>
+          <tr><td>10</td><td><strong>FURIA</strong></td><td>SA</td><td>86.2</td><td>Dust2</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-3">
+      <article class="card featured">
+        <span class="card-tag">Лидер</span>
+        <h3>NAVI — стабильный топ-1</h3>
+        <p>Снайперский дуэт держит рейтинг выше 94 второй сезон подряд. Пик Mirage — почти гарантированный винрейт 70 %.</p>
+      </article>
+      <article class="card">
+        <span class="card-tag">Прорыв</span>
+        <h3>Team Spirit в топ-3</h3>
+        <p>Молодой состав выиграл два весенних ивента подряд и закрепился в тройке рейтинга.</p>
+      </article>
+      <article class="card">
+        <span class="card-tag">Ротация</span>
+        <h3>G2 меняют капитана</h3>
+        <p>Смена ингейм-лидера перед Major — главный трансферный сюжет апреля.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>CS2 Zone</h4>
+        <p>Неофициальный справочник по соревновательной сцене Counter-Strike 2.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Внешние источники</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.hltv.org/" target="_blank" rel="noopener">HLTV — рейтинги команд</a></li>
+          <li><a href="https://liquipedia.net/counterstrike/" target="_blank" rel="noopener">Liquipedia — составы</a></li>
+          <li><a href="https://csgorating.org/" target="_blank" rel="noopener">CS Rating — игроки</a></li>
+          <li><a href="https://twitter.com/CS2" target="_blank" rel="noopener">X / Twitter — CS2</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="teams.html">Команды</a></li>
+          <li><a href="events.html">Турниры</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 CS2 Zone · учебный проект</span>
+      <span>Все права на товарные знаки принадлежат Valve Corporation</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
